@@ -35,7 +35,8 @@ void I3Calculator::CherenkovCalc(const I3Particle& particle,  // input
 
     I3Position appos_ss;
     double apdist_ss;
-    ClosestApproachCalc(particle,position, appos, apdist, appos_ss, apdist_ss);
+    ClosestApproachCalc(particle,position, appos, apdist, appos_ss, apdist_ss);	
+
     double s = DistanceAlongTrack(particle, appos); //distance between track position and closest approach position
 
     chdist = apdist/sin(changle);  //distance between cherenkov position and OM
